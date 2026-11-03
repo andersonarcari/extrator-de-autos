@@ -15,7 +15,7 @@
 (function () {
   "use strict";
 
-  var VERSAO = "0.3.4";
+  var VERSAO = "0.3.5";
   var BRASAO = "data:image/png;base64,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";
   var FILTRO_UNIDADE = "MAmb";
   var STATUS_CANCELADO = "cancel";
@@ -249,6 +249,37 @@
   };
   function rotulo(mapa, cod) { return cod ? (mapa[cod] || String(cod)) : ""; }
 
+  // ------------------------------------------------------------- PECMA
+  // Consulta o módulo PECMA (mesmo portal e mesmo login) pelo número do auto.
+  // Status possíveis no PECMA: Pendente, Concluída, Revalidação, Deletada.
+  var acessoPecma = null; // null = ainda não testado; false = sem acesso para este usuário
+  async function situacaoPecma(numeroAuto, ui) {
+    if (acessoPecma === false) return "Sem acesso ao PECMA";
+    if (cancelado) throw new Error("Cancelado pelo usuário");
+    var corpo = new URLSearchParams({ num_ai: numeroAuto, unidade: "", nome_razao: "", cpf_cnpj: "", status_solicitacao: "", dt_adesao_pecma: "-" });
+    var resp, dados = null;
+    try {
+      resp = await fetch("/pecma/api/buscarSolicitacoes", { method: "POST", headers: { Authorization: "Bearer " + tokenAtual() }, body: corpo });
+      if (resp.ok) dados = await resp.json();
+    } catch (e) { dados = null; }
+    if (!dados || !Array.isArray(dados.solicitacoes)) {
+      if (resp && (resp.status === 401 || resp.status === 403)) {
+        if (acessoPecma !== false) ui.log("  [AVISO] Seu usuário não tem acesso ao relatório do PECMA. A coluna PECMA sairá como 'Sem acesso ao PECMA'.", "aviso");
+        acessoPecma = false;
+        return "Sem acesso ao PECMA";
+      }
+      ui.log("  [AVISO] Auto " + numeroAuto + ": não foi possível consultar o PECMA" + (resp ? " (HTTP " + resp.status + ")" : "") + ".", "aviso");
+      return "Não verificado";
+    }
+    acessoPecma = true;
+    var sol = dados.solicitacoes.filter(function (x) { return String(x.num_ai || "").trim() === numeroAuto; });
+    if (!sol.length) return "Não aderiu";
+    var ativas = sol.filter(function (x) { return !/delet/i.test(x.status_solicitacao || ""); });
+    if (!ativas.length) return "Não aderiu (solicitação excluída)";
+    ativas.sort(function (a, b) { return String(b.created_at || "").localeCompare(String(a.created_at || "")); });
+    return String(ativas[0].status_solicitacao || "Aderiu (status não informado)");
+  }
+
   // Escolhe a cientificação de um auto: a vigente, se houver; senão a mais recente.
   function cientificacaoDoAuto(lista, numeroAuto) {
     var doAuto = (lista || []).filter(function (c) {
@@ -279,7 +310,9 @@
     try { cients = await api("/fisc/documentoscientificacao/atofiscalizacao/" + ato.id) || []; }
     catch (e) { if (cancelado) throw e; ui.log("  [AVISO] Ato " + ato.numero + ": não foi possível ler a cientificação (" + e.message + ").", "aviso"); }
     ui.log("  Ato " + ato.numero + ": " + autos.length + " Auto(s) aceito(s).");
-    return autos.map(function (a) {
+    var pecmas = [];
+    for (var ip = 0; ip < autos.length; ip++) pecmas.push(await situacaoPecma(autos[ip].numeroAuto, ui));
+    return autos.map(function (a, idx) {
       var tipo = "", situacao = "";
       if (cients === null) { tipo = "Não verificado"; situacao = "Não verificado"; }
       else {
@@ -291,7 +324,7 @@
           if (c.total > 1) ui.log("  Auto " + a.numeroAuto + ": " + c.total + " cientificações; usada a " + (c.escolhida.cientificacaoVigente ? "vigente" : "mais recente") + ".");
         }
       }
-      return { ato: ato.numero, auto: a.numeroAuto, data: a.data, autuado: a.autuado, municipio: municipio, militar: a.servidor, matricula: a.masp, tipoCient: tipo, situacaoCient: situacao };
+      return { ato: ato.numero, auto: a.numeroAuto, data: a.data, autuado: a.autuado, municipio: municipio, militar: a.servidor, matricula: a.masp, tipoCient: tipo, situacaoCient: situacao, pecma: pecmas[idx] };
     });
   }
 
@@ -328,8 +361,8 @@
   }
   function gerarExcel(nomeSrai, dataIni, dataFim, linhas, f1, errosF2) {
     var wb = XLSX.utils.book_new();
-    var cab = ["ATO DE FISCALIZAÇÃO", "AUTO DE INFRAÇÃO", "DATA", "AUTUADO", "MUNICÍPIO", "MILITAR", "MATRÍCULA", "TIPO DE CIENTIFICAÇÃO", "SITUAÇÃO DA CIENTIFICAÇÃO"];
-    var dados = [cab].concat(linhas.map(function (l) { return [l.ato, l.auto, l.data, l.autuado, l.municipio, l.militar, l.matricula, l.tipoCient, l.situacaoCient]; }));
+    var cab = ["ATO DE FISCALIZAÇÃO", "AUTO DE INFRAÇÃO", "DATA", "AUTUADO", "MUNICÍPIO", "MILITAR", "MATRÍCULA", "TIPO DE CIENTIFICAÇÃO", "SITUAÇÃO DA CIENTIFICAÇÃO", "ADESÃO AO PECMA"];
+    var dados = [cab].concat(linhas.map(function (l) { return [l.ato, l.auto, l.data, l.autuado, l.municipio, l.militar, l.matricula, l.tipoCient, l.situacaoCient, l.pecma]; }));
     var ws = XLSX.utils.aoa_to_sheet(dados); ajustarLarguras(ws, dados);
     XLSX.utils.book_append_sheet(wb, ws, "Relatório");
 
@@ -411,7 +444,7 @@
     var m = minutosRestantesToken();
     if (m == null || m <= 0) { ui.log("Sessão não encontrada ou expirada. Faça login no Ecosistemas.", "erro"); return; }
     var dIni = isoParaBr(iIso), dFim = isoParaBr(fIso);
-    rodando = true; cancelado = false; cacheDetalheAto = {};
+    rodando = true; cancelado = false; cacheDetalheAto = {}; acessoPecma = null;
     el("gerar").disabled = true; el("gerar").style.opacity = ".5"; el("cancelar").style.display = "block";
     el("log").innerHTML = "";
     var t0 = Date.now();
